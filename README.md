@@ -53,9 +53,9 @@ Base parameters:
 
 Run the script:
 
-    ```bash
-    python3 qr_generator.py
-    ```
+  ```bash
+  python3 qr_generator.py
+  ```
 
 ### Output:
 
